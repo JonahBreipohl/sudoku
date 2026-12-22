@@ -5,7 +5,10 @@
   "name": "sudoku",
   "compatibility_date": "2026-10-01",
   "assets": {
-    "directory": "./dist"
+    // The app lives in the JonahSite repo now. This serves only the page that sends people there, and
+    // the hand-over of what they saved here. Unknown paths get that page too, so old links work.
+    "directory": "./moved",
+    "not_found_handling": "single-page-application"
   },
   // Branch builds run `wrangler preview`, which refuses to start without this block. Empty means
   // previews use the settings above as they are; production deploys ignore it.

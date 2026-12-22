@@ -1,3 +1,7 @@
+> **Moved.** This project now lives in the JonahSite repo (`public/sudoku/` and `projects/sudoku/`) and at
+> https://jonahbreipohl.com/sudoku/. This repo only keeps the old address working (`moved/`): don't archive
+> its Worker, and make changes in JonahSite.
+
 # Browser Sudoku
 
 A Sudoku app that runs entirely in the browser. It is a static site: no backend, no accounts,

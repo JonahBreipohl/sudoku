@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sudoku has moved</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://jonahbreipohl.com/sudoku/">
+  <!-- A page, not an HTTP redirect: the old offline service workers can't follow a redirect to another
+       address and would show their cached copy. Path, query and hash carry over, so old links work. -->
+  <script>
+    location.replace("https://jonahbreipohl.com/sudoku" + location.pathname + location.search + location.hash);
+  </script>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; padding: 32px 16px; font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+    a { display: inline-block; padding: 10px; }
+  </style>
+</head>
+<body>
+  <p>Sudoku has moved.<br><a href="https://jonahbreipohl.com/sudoku/">jonahbreipohl.com/sudoku</a></p>
+</body>
+</html>
