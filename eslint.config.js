@@ -7,6 +7,7 @@ export default tseslint.config(
   { ignores: ["dist", "node_modules", "playwright-report", "test-results", "public/puzzles", "coverage"] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
+  { files: ["moved/sw.js"], languageOptions: { globals: globals.serviceworker } },
   {
     files: ["src/**/*.{ts,tsx}"],
     languageOptions: { globals: globals.browser },

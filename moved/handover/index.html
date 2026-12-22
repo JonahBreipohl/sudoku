@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moving saved progress</title>
+  <meta name="robots" content="noindex">
+  <!-- Opened in a hidden frame by jonahbreipohl.com/handover.js, which asks for what was saved at this
+       address. Answers only that site, and only over the same protocol. -->
+  <script>
+    addEventListener("message", function (e) {
+      var from;
+      try { from = new URL(e.origin); } catch (err) { return; }
+      if (from.protocol !== location.protocol || !/^(www\.)?jonahbreipohl\.com$/.test(from.hostname)) return;
+      if (!e.data || e.data.handover !== "sudoku") return;
+      var items = null;
+      try {
+        items = {};
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          items[k] = localStorage.getItem(k);
+        }
+      } catch (err) { items = null; }
+      e.source.postMessage({ handover: "sudoku", items: items }, e.origin);
+    });
+  </script>
+</head>
+<body></body>
+</html>
